@@ -1,7 +1,6 @@
 Markdown Cheatsheet
 
 [Headers](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers)
-[H1](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#h1)
 
 # H1
 ## H2
@@ -19,6 +18,7 @@ Alt-H2
 ------
 
 [Emphasis](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#emphasis)
+
 Emphasis, aka italics, with *asterisks* or _underscores_.
 
 Strong emphasis, aka bold, with **asterisks** or __underscores__.
@@ -26,3 +26,5 @@ Strong emphasis, aka bold, with **asterisks** or __underscores__.
 Combined emphasis with **asterisks and _underscores_**.
 
 Strikethrough uses two tildes. ~~Scratch this.~~
+
+
