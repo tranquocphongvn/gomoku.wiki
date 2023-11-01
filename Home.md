@@ -1,6 +1,7 @@
 Markdown Cheatsheet
 
 [Headers](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers)
+[Code and Syntax Highlighting](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
 
 # H1
 ## H2
@@ -47,3 +48,6 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 * Unordered list can use asterisks
 - Or minuses
 + Or pluses
+
+* First list item
+  - First nested list item
