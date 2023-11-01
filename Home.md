@@ -1,7 +1,8 @@
 Markdown Cheatsheet
 
-[Headers](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers)
-[Code and Syntax Highlighting](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
+[Headers](https://github.com/tranquocphongvn/gomoku/wiki#headers)
+[H1](https://github.com/tranquocphongvn/gomoku/wiki#h1)
+[Code and Syntax Highlighting](https://github.com/tranquocphongvn/gomoku/wiki#code)
 
 # H1
 ## H2
