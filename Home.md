@@ -56,3 +56,8 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 * First list item
   - First nested list item
+  - Second nested list item
+
+  * Second list item
+    - First nested list second item
+    - Second nested list second item
