@@ -3,9 +3,9 @@ Markdown Cheatsheet
 # [Headers](https://github.com/tranquocphongvn/gomoku/wiki#headers)
 
 # [H1](https://github.com/tranquocphongvn/gomoku/wiki#h1)
-## [H1](https://github.com/tranquocphongvn/gomoku/wiki#h2)
+## [H2](https://github.com/tranquocphongvn/gomoku/wiki#h2)
 
-# [Code and Syntax Highlighting](https://github.com/tranquocphongvn/gomoku/wiki#code)
+# [Code and Syntax Highlighting](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
 
 
 # H1
